@@ -24,3 +24,8 @@ select count(fkCardPack) as [count], packname
 from tblVirtualPurchase join tblCardPack on idCardPack = fkCardPack
 where numcards = 0
 group by fkCardPack, packname
+
+//Links vor Charts
+https://stackoverflow.com/questions/22680350/how-to-use-google-chart-using-dynamic-data-from-json
+
+
