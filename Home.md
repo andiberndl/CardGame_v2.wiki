@@ -29,3 +29,15 @@ group by fkCardPack, packname
 https://stackoverflow.com/questions/22680350/how-to-use-google-chart-using-dynamic-data-from-json
 
 http://www.c-sharpcorner.com/UploadFile/4d9083/how-to-create-google-charts-in-Asp-Net-with-json879/
+
+
+//proc for packChart
+create proc pPackChart
+as
+begin
+select count(*) as amount, packname
+from tblVirtualPurchase join tblCardPack on idCardPack = fkCardPack
+group by packname
+end
+
+
